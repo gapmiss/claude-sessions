@@ -129,6 +129,8 @@ export const REVIEWED_RECORD_TYPES = new Map<string, string>([
 	['tools-used', 'Running list of distinct tool names used so far (`tools`). Derivable from tool_use blocks, and the summary panel already charts tool usage'],
 	// CC ~2.1.317. Repeated through the session with the same values.
 	['session-owner', 'Account and organization UUIDs that own the session (`accountUuid`, `organizationUuid`, `sessionId`). Identity metadata the reader does not show'],
+	// CC 2.1.337. About one per API request, always with the same values.
+	['api-request-route', 'Which provider and credential served an API request (`provider`, `credential`, `sessionId`), for example anthropic and login. Routing metadata, not session activity'],
 ]);
 
 // ── Special model values ─────────────────────────────────────

@@ -1154,6 +1154,7 @@ describe('reviewed attachment subtypes', () => {
 			{ type: 'api-request-shape', shapeHash: 'h0', shape: { system: [], tools: [] } },
 			{ type: 'tools-used', tools: ['Bash', 'Write'], sessionId: 's1' },
 			{ type: 'session-owner', accountUuid: 'a1', organizationUuid: 'o1', sessionId: 's1' },
+			{ type: 'api-request-route', provider: 'anthropic', credential: 'login', sessionId: 's1' },
 		));
 		expect(quiet.warnings?.some(w => w.type === 'unknown_record_type')).toBeFalsy();
 
