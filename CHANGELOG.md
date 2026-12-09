@@ -8,6 +8,13 @@ For Claude Code version compatibility, see [COMPATIBILITY.md](COMPATIBILITY.md).
 
 ---
 
+## [0.3.37] - 2026-12-09
+
+### Fixed
+- **"Check for plugin updates" banner on CC 2.1.337 sessions**: the new `api-request-route` record raised an unknown type warning. Claude Code writes one about once per API request, and it holds only the provider and credential that served the request (`anthropic` and `login` in every record seen), plus the session id. That is routing metadata, not session activity, so it joins `REVIEWED_RECORD_TYPES`
+
+---
+
 ## [0.3.36] - 2026-11-16
 
 ### Added
@@ -549,6 +556,7 @@ For Claude Code version compatibility, see [COMPATIBILITY.md](COMPATIBILITY.md).
 
 ---
 
+[0.3.37]: https://github.com/gapmiss/claude-sessions/compare/0.3.36...0.3.37
 [0.3.36]: https://github.com/gapmiss/claude-sessions/compare/0.3.35...0.3.36
 [0.3.35]: https://github.com/gapmiss/claude-sessions/compare/0.3.34...0.3.35
 [0.3.34]: https://github.com/gapmiss/claude-sessions/compare/0.3.33...0.3.34
